@@ -1,0 +1,5 @@
+christmas-wheel-2025/
+│
+├─ index.html         ← Main HTML page with the wheel
+├─ jingle.mp3         ← Christmas jingle sound (or link inside HTML)
+└─ README.md          ← Optional description
